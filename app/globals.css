@@ -1,17 +1,23 @@
+
 @import "tailwindcss";
 
 :root {
-  /* Brand colours */
-  --color-forest: #496b46;
-  --color-gold: #e9bd54;
-  --color-cream: #f7f4e9;
-  --color-charcoal: #303a32;
-  --color-white: #ffffff;
+  /* Wellspring brand palette */
+  --brand-green: #005b3b;
+  --brand-green-dark: #00452e;
+  --brand-green-deep: #003b29;
+  --brand-yellow: #ffcc24;
 
-  /* Supporting colours */
-  --color-muted: #737b72;
-  --color-border: #e5e2d8;
-  --color-surface: #ffffff;
+  /* Page and section backgrounds */
+  --brand-cream: #fbfaf5;
+  --brand-white: #ffffff;
+  --brand-pale-green: #edf5df;
+  --brand-soft-green: #dcebcf;
+
+  /* Text and borders */
+  --text-primary: #17251d;
+  --text-secondary: #626b63;
+  --line-border: #e8e7df;
 
   /* Typography */
   --font-heading: var(--font-lora);
@@ -22,12 +28,17 @@
 }
 
 @theme inline {
-  --color-forest: var(--color-forest);
-  --color-gold: var(--color-gold);
-  --color-cream: var(--color-cream);
-  --color-charcoal: var(--color-charcoal);
-  --color-muted: var(--color-muted);
-  --color-border: var(--color-border);
+  --color-forest: var(--brand-green);
+  --color-forest-dark: var(--brand-green-dark);
+  --color-forest-deep: var(--brand-green-deep);
+  --color-gold: var(--brand-yellow);
+  --color-cream: var(--brand-cream);
+  --color-white: var(--brand-white);
+  --color-pale-green: var(--brand-pale-green);
+  --color-soft-green: var(--brand-soft-green);
+  --color-charcoal: var(--text-primary);
+  --color-muted: var(--text-secondary);
+  --color-border: var(--line-border);
 
   --font-sans: var(--font-dm-sans);
   --font-serif: var(--font-lora);
@@ -43,8 +54,8 @@ html {
 
 body {
   margin: 0;
-  background-color: var(--color-cream);
-  color: var(--color-charcoal);
+  background-color: var(--brand-cream);
+  color: var(--text-primary);
   font-family: var(--font-body), sans-serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -56,7 +67,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading), serif;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 button,
@@ -82,8 +93,19 @@ img {
 }
 
 ::selection {
-  background-color: var(--color-gold);
-  color: var(--color-charcoal);
+  background-color: var(--brand-yellow);
+  color: var(--text-primary);
+}
+
+.container-width {
+  width: min(100% - 40px, var(--container-width));
+  margin-inline: auto;
+}
+
+@media (min-width: 1024px) {
+  .container-width {
+    width: min(100% - 64px, var(--container-width));
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
