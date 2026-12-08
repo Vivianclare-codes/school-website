@@ -1,5 +1,6 @@
 
 import Link from "next/link";
+import SchoolCrest from "@/components/ui/SchoolCrest";
 
 const quickLinks = [
   { label: "Home", href: "/" },
@@ -16,49 +17,43 @@ const schoolLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-forest-deep text-white">
-      <div className="container-width">
-        {/* Main footer */}
-        <div className="grid grid-cols-1 gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-12 lg:py-14">
-          {/* School identity */}
-          <div>
-            <Link href="/" className="inline-flex items-center gap-3">
-              <span
-                className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-gold font-serif text-xl font-bold text-gold"
-                aria-hidden="true"
-              >
-                W
-              </span>
-
+    <footer className="relative isolate overflow-hidden bg-forest-deep text-white">
+      <div className="container-width relative z-10">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-8 py-8 sm:gap-10 lg:grid-cols-[1.25fr_0.8fr_1fr_1fr] lg:gap-12 lg:py-12">
+          <div className="col-span-2 lg:col-span-1">
+            <Link
+              href="/"
+              aria-label="Wellspring Schools home"
+              className="group inline-flex items-center gap-2"
+            >
+              <SchoolCrest className="h-10 w-9 shrink-0" />
               <span className="flex flex-col">
-                <span className="font-serif text-xl font-bold leading-tight text-white">
+                <span className="font-serif text-lg font-bold leading-tight text-white transition-colors duration-200 group-hover:text-gold sm:text-xl">
                   Wellspring
                 </span>
-                <span className="font-serif text-base font-semibold leading-tight text-white">
+                <span className="font-serif text-sm font-semibold leading-tight text-white sm:text-base">
                   Schools
                 </span>
               </span>
             </Link>
 
-            <p className="mt-5 max-w-xs text-sm leading-7 text-white/75">
-              Nurturing Minds, Shaping Tomorrow. A welcoming learning
-              community committed to helping every child learn, grow and
-              reach their potential.
+            <p className="mt-4 max-w-xs text-sm leading-6 text-white/75">
+              Nurturing minds, shaping tomorrow. We help every child learn,
+              grow and reach their potential.
             </p>
           </div>
 
-          {/* Quick links */}
           <div>
-            <h2 className="font-serif text-lg font-semibold text-gold">
+            <h2 className="font-serif text-sm font-semibold text-gold sm:text-base">
               Quick Links
             </h2>
 
-            <ul className="mt-5 space-y-3">
+            <ul className="mt-3 space-y-2 sm:mt-4 sm:space-y-3">
               {quickLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-white/75 transition-colors hover:text-gold"
+                    className="inline-flex text-sm text-white/75 transition-colors duration-200 hover:text-gold"
                   >
                     {link.label}
                   </Link>
@@ -67,18 +62,17 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* School resources */}
           <div>
-            <h2 className="font-serif text-lg font-semibold text-gold">
+            <h2 className="font-serif text-sm font-semibold text-gold sm:text-base">
               School Resources
             </h2>
 
-            <ul className="mt-5 space-y-3">
+            <ul className="mt-3 space-y-2 sm:mt-4 sm:space-y-3">
               {schoolLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-white/75 transition-colors hover:text-gold"
+                    className="inline-flex text-sm text-white/75 transition-colors duration-200 hover:text-gold"
                   >
                     {link.label}
                   </Link>
@@ -87,13 +81,12 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact information */}
-          <div>
-            <h2 className="font-serif text-lg font-semibold text-gold">
+          <div className="col-span-2 sm:col-span-1">
+            <h2 className="font-serif text-sm font-semibold text-gold sm:text-base">
               Contact Us
             </h2>
 
-            <div className="mt-5 space-y-4 text-sm leading-6 text-white/75">
+            <div className="mt-3 space-y-3 text-sm leading-6 text-white/75 sm:mt-4">
               <p>
                 Umuahia,
                 <br />
@@ -106,26 +99,38 @@ export default function Footer() {
 
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center rounded-md bg-gold px-5 py-3 text-xs font-bold text-charcoal transition-colors hover:bg-white"
+                className="inline-flex items-center justify-center rounded-full bg-gold px-4 py-2.5 text-sm font-bold text-charcoal transition-[background-color,transform] duration-200 hover:-translate-y-0.5 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
               >
                 Get in Touch
+                <span className="ml-2" aria-hidden="true">
+                  →
+                </span>
               </Link>
             </div>
           </div>
         </div>
 
-        {/* Copyright strip */}
-        <div className="border-t border-white/20 py-5">
-          <div className="flex flex-col gap-3 text-center text-xs text-white/65 sm:flex-row sm:items-center sm:justify-between sm:text-left">
-            <p>
-              © 2026 Wellspring Schools. All rights reserved.
-            </p>
-
-            <p>
-              Nurturing Minds, Shaping Tomorrow.
-            </p>
+        <div className="border-t border-white/20 pb-8 pt-4 sm:pb-10 sm:pt-5">
+          <div className="flex flex-col gap-2 text-[11px] leading-5 text-white/65 sm:flex-row sm:items-center sm:justify-between sm:text-xs">
+            <p>© 2026 Wellspring Schools. All rights reserved.</p>
+            <p>Designed by VivianCodes</p>
           </div>
         </div>
+      </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-8"
+      >
+        <svg
+          viewBox="0 0 1440 32"
+          preserveAspectRatio="none"
+          className="h-full w-full"
+        >
+          <path
+            d="M0 21C240 31 420 8 660 14C900 20 1100 31 1290 12C1360 5 1400 2 1440 0V32H0Z"
+            fill="#FFCC24"
+          />
+        </svg>
       </div>
     </footer>
   );
