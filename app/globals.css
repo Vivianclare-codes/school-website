@@ -57,6 +57,8 @@ body {
   background-color: var(--brand-cream);
   color: var(--text-primary);
   font-family: var(--font-body), sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -100,6 +102,80 @@ img {
 .container-width {
   width: min(100% - 40px, var(--container-width));
   margin-inline: auto;
+}
+
+main p {
+  line-height: 1.75;
+}
+
+main [class*="text-xs"] {
+  font-size: 13px;
+}
+
+main [class*="text-sm"] {
+  font-size: 15px;
+}
+
+main [class*="text-[8px]"],
+main [class*="text-[9px]"],
+main [class*="text-[10px]"] {
+  font-size: 13px;
+}
+
+main [class*="text-[11px]"] {
+  font-size: 13px;
+}
+
+main [class*="text-[12px]"] {
+  font-size: 13px;
+}
+
+@media (min-width: 640px) {
+  main [class*="text-xs"] {
+    font-size: 13px;
+  }
+
+  main [class*="text-sm"] {
+    font-size: 16px;
+  }
+
+  main [class*="text-[8px]"],
+  main [class*="text-[9px]"],
+  main [class*="text-[10px]"] {
+    font-size: 13px;
+  }
+
+  main [class*="text-[11px]"] {
+    font-size: 13px;
+  }
+}
+
+@media (hover: hover) {
+  main article img,
+  main section [class*="overflow-hidden"] img {
+    transition: transform 350ms ease;
+  }
+
+  main article:hover img,
+  main section [class*="overflow-hidden"]:hover img {
+    transform: scale(1.015);
+  }
+}
+
+@keyframes gentle-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main > section {
+  animation: gentle-fade-up 500ms ease-out both;
 }
 
 @media (min-width: 1024px) {

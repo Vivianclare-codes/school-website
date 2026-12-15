@@ -28,7 +28,7 @@ export default function FeaturedNewsSection() {
           </div>
 
           <div>
-            <span className="inline-block rounded-full bg-pale-green px-2 py-1 text-[9px] font-bold text-forest sm:px-3 sm:text-xs">
+            <span className="inline-block rounded-full bg-pale-green px-2 py-1 text-xs font-bold text-forest sm:px-3 sm:text-sm">
               School Highlights
             </span>
 

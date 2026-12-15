@@ -19,17 +19,17 @@ export default function WelcomeSection() {
           </div>
 
           <div className="min-w-0 py-1">
-            <h2 className="text-[clamp(0.8rem,3.5vw,1.875rem)] font-bold leading-tight text-charcoal">
+            <h2 className="text-[clamp(1.25rem,3.5vw,1.875rem)] font-bold leading-tight text-charcoal">
               Welcome to Wellspring Schools
             </h2>
 
-            <p className="mt-2 text-[clamp(0.6rem,1.8vw,1rem)] leading-[1.5] text-muted sm:mt-4 sm:leading-7">
+            <p className="mt-2 text-[clamp(0.875rem,1.8vw,1rem)] leading-[1.65] text-muted sm:mt-4 sm:leading-7">
               We are committed to providing quality education in a safe,
               supportive and stimulating environment where every child
               can thrive.
             </p>
 
-            <p className="mt-2 text-[clamp(0.6rem,1.8vw,1rem)] leading-[1.5] text-muted sm:mt-3 sm:leading-7">
+            <p className="mt-2 text-[clamp(0.875rem,1.8vw,1rem)] leading-[1.65] text-muted sm:mt-3 sm:leading-7">
               Our vision is to raise confident, well-rounded individuals
               who are equipped to make a positive impact in society.
             </p>

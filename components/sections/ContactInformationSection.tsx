@@ -25,7 +25,7 @@ export default function ContactInformationSection() {
           <h2 className="font-heading text-2xl font-bold text-charcoal sm:text-3xl">
             How Can We Help You?
           </h2>
-          <p className="mt-3 max-w-2xl text-xs leading-6 text-muted sm:text-sm">
+          <p className="mt-3 max-w-2xl text-base leading-7 text-muted">
             Whether you&apos;re interested in admission, have a question about
             our school or simply want to learn more, we&apos;re happy to hear
             from you.
@@ -38,7 +38,7 @@ export default function ContactInformationSection() {
               Contact Information
             </h3>
 
-            <p className="mt-2 text-[10px] leading-5 text-white/75 sm:text-sm sm:leading-6">
+            <p className="mt-2 text-sm leading-6 text-white/75 sm:text-base">
               Find us in Umuahia, Abia State, Nigeria.
             </p>
 
@@ -48,8 +48,8 @@ export default function ContactInformationSection() {
                   <span aria-hidden="true">⌖</span>
                 </span>
                 <div>
-                  <h4 className="text-xs font-bold sm:text-sm">Our Location</h4>
-                  <p className="mt-1 text-[10px] leading-5 text-white/75 sm:text-sm">
+                  <h4 className="text-sm font-bold sm:text-base">Our Location</h4>
+                  <p className="mt-1 text-sm leading-6 text-white/75">
                     Umuahia, Abia State, Nigeria
                   </p>
                 </div>
@@ -60,10 +60,10 @@ export default function ContactInformationSection() {
                   <span aria-hidden="true">✉</span>
                 </span>
                 <div>
-                  <h4 className="text-xs font-bold sm:text-sm">
+                  <h4 className="text-sm font-bold sm:text-base">
                     General Enquiries
                   </h4>
-                  <p className="mt-1 text-[10px] leading-5 text-white/75 sm:text-sm">
+                  <p className="mt-1 text-sm leading-6 text-white/75">
                     Use the enquiry form to reach the school.
                   </p>
                 </div>
@@ -74,10 +74,10 @@ export default function ContactInformationSection() {
                   <span aria-hidden="true">✦</span>
                 </span>
                 <div>
-                  <h4 className="text-xs font-bold sm:text-sm">
+                  <h4 className="text-sm font-bold sm:text-base">
                     Admissions
                   </h4>
-                  <p className="mt-1 text-[10px] leading-5 text-white/75 sm:text-sm">
+                  <p className="mt-1 text-sm leading-6 text-white/75">
                     Enquire about Nursery, Primary and Secondary admission.
                   </p>
                 </div>
@@ -91,20 +91,20 @@ export default function ContactInformationSection() {
           >
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label htmlFor="contact-name" className="mb-1 block text-[10px] font-semibold text-charcoal sm:text-xs">
+                <label htmlFor="contact-name" className="mb-1 block text-sm font-semibold text-charcoal">
                   Your Name
                 </label>
                 <input
                   id="contact-name"
                   name="name"
                   required
-                  className="w-full rounded-lg border border-border px-2 py-2 text-xs outline-none focus:border-forest sm:px-3 sm:py-3 sm:text-sm"
+                  className="w-full rounded-lg border border-border px-2 py-2 text-sm outline-none focus:border-forest sm:px-3 sm:py-3 sm:text-base"
                   placeholder="Full name"
                 />
               </div>
 
               <div>
-                <label htmlFor="contact-phone" className="mb-1 block text-[10px] font-semibold text-charcoal sm:text-xs">
+                <label htmlFor="contact-phone" className="mb-1 block text-sm font-semibold text-charcoal">
                   Phone Number
                 </label>
                 <input
@@ -112,14 +112,14 @@ export default function ContactInformationSection() {
                   name="phone"
                   type="tel"
                   required
-                  className="w-full rounded-lg border border-border px-2 py-2 text-xs outline-none focus:border-forest sm:px-3 sm:py-3 sm:text-sm"
+                  className="w-full rounded-lg border border-border px-2 py-2 text-sm outline-none focus:border-forest sm:px-3 sm:py-3 sm:text-base"
                   placeholder="Phone number"
                 />
               </div>
             </div>
 
             <div>
-              <label htmlFor="contact-email" className="mb-1 block text-[10px] font-semibold text-charcoal sm:text-xs">
+              <label htmlFor="contact-email" className="mb-1 block text-sm font-semibold text-charcoal">
                 Email Address
               </label>
               <input
@@ -127,13 +127,13 @@ export default function ContactInformationSection() {
                 name="email"
                 type="email"
                 required
-                className="w-full rounded-lg border border-border px-2 py-2 text-xs outline-none focus:border-forest sm:px-3 sm:py-3 sm:text-sm"
+                className="w-full rounded-lg border border-border px-2 py-2 text-sm outline-none focus:border-forest sm:px-3 sm:py-3 sm:text-base"
                 placeholder="you@example.com"
               />
             </div>
 
             <div>
-              <label htmlFor="contact-subject" className="mb-1 block text-[10px] font-semibold text-charcoal sm:text-xs">
+              <label htmlFor="contact-subject" className="mb-1 block text-sm font-semibold text-charcoal">
                 Subject
               </label>
               <select
@@ -141,7 +141,7 @@ export default function ContactInformationSection() {
                 name="subject"
                 required
                 defaultValue=""
-                className="w-full rounded-lg border border-border bg-white px-2 py-2 text-xs outline-none focus:border-forest sm:px-3 sm:py-3 sm:text-sm"
+                className="w-full rounded-lg border border-border bg-white px-2 py-2 text-sm outline-none focus:border-forest sm:px-3 sm:py-3 sm:text-base"
               >
                 <option value="" disabled>Select an enquiry</option>
                 <option>Admissions</option>
@@ -152,7 +152,7 @@ export default function ContactInformationSection() {
             </div>
 
             <div>
-              <label htmlFor="contact-message" className="mb-1 block text-[10px] font-semibold text-charcoal sm:text-xs">
+              <label htmlFor="contact-message" className="mb-1 block text-sm font-semibold text-charcoal">
                 Your Message
               </label>
               <textarea
@@ -160,7 +160,7 @@ export default function ContactInformationSection() {
                 name="message"
                 rows={4}
                 required
-                className="w-full resize-y rounded-lg border border-border px-2 py-2 text-xs outline-none focus:border-forest sm:px-3 sm:py-3 sm:text-sm"
+                className="w-full resize-y rounded-lg border border-border px-2 py-2 text-sm outline-none focus:border-forest sm:px-3 sm:py-3 sm:text-base"
                 placeholder="Write your message here..."
               />
             </div>

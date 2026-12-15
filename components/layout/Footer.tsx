@@ -37,14 +37,14 @@ export default function Footer() {
               </span>
             </Link>
 
-            <p className="mt-4 max-w-xs text-sm leading-6 text-white/75">
+            <p className="mt-4 max-w-xs text-[15px] leading-7 text-white/75 sm:text-base">
               Nurturing minds, shaping tomorrow. We help every child learn,
               grow and reach their potential.
             </p>
           </div>
 
           <div>
-            <h2 className="font-serif text-sm font-semibold text-gold sm:text-base">
+            <h2 className="font-serif text-base font-semibold text-gold">
               Quick Links
             </h2>
 
@@ -53,7 +53,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="inline-flex text-sm text-white/75 transition-colors duration-200 hover:text-gold"
+                    className="inline-flex text-[15px] text-white/75 transition-colors duration-200 hover:text-gold sm:text-base"
                   >
                     {link.label}
                   </Link>
@@ -63,7 +63,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h2 className="font-serif text-sm font-semibold text-gold sm:text-base">
+            <h2 className="font-serif text-base font-semibold text-gold">
               School Resources
             </h2>
 
@@ -72,7 +72,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="inline-flex text-sm text-white/75 transition-colors duration-200 hover:text-gold"
+                    className="inline-flex text-[15px] text-white/75 transition-colors duration-200 hover:text-gold sm:text-base"
                   >
                     {link.label}
                   </Link>
@@ -82,11 +82,11 @@ export default function Footer() {
           </div>
 
           <div className="col-span-2 sm:col-span-1">
-            <h2 className="font-serif text-sm font-semibold text-gold sm:text-base">
+            <h2 className="font-serif text-base font-semibold text-gold">
               Contact Us
             </h2>
 
-            <div className="mt-3 space-y-3 text-sm leading-6 text-white/75 sm:mt-4">
+            <div className="mt-3 space-y-3 text-[15px] leading-7 text-white/75 sm:mt-4 sm:text-base">
               <p>
                 Umuahia,
                 <br />
