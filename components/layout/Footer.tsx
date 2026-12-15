@@ -113,7 +113,14 @@ export default function Footer() {
         <div className="border-t border-white/20 pb-8 pt-4 sm:pb-10 sm:pt-5">
           <div className="flex flex-col gap-2 text-[11px] leading-5 text-white/65 sm:flex-row sm:items-center sm:justify-between sm:text-xs">
             <p>© 2026 Wellspring Schools. All rights reserved.</p>
-            <p>Designed by VivianCodes</p>
+            <a
+              href="https://viviancodes.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors duration-200 hover:text-gold"
+            >
+              Designed by VivianCodes
+            </a>
           </div>
         </div>
       </div>
